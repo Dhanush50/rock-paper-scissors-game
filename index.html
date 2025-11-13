@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game 🎮</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Rock Paper Scissors</h1>
+            <p class="subtitle">Challenge the computer in this classic game!</p>
+        </header>
+
+        <div class="game-area">
+            <div class="choices">
+                <p>Choose your move:</p>
+                <div class="buttons">
+                    <button id="rock" class="choice-btn" title="Rock">
+                        <span class="emoji">🪨</span>
+                        <span class="label">Rock</span>
+                    </button>
+                    <button id="paper" class="choice-btn" title="Paper">
+                        <span class="emoji">📄</span>
+                        <span class="label">Paper</span>
+                    </button>
+                    <button id="scissors" class="choice-btn" title="Scissors">
+                        <span class="emoji">✂️</span>
+                        <span class="label">Scissors</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <div class="moves-display">
+                    <div class="move player-move">
+                        <span class="move-label">Your Move</span>
+                        <span id="player-move" class="move-emoji">-</span>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="move computer-move">
+                        <span class="move-label">Computer</span>
+                        <span id="computer-move" class="move-emoji">-</span>
+                    </div>
+                </div>
+
+                <div id="result" class="result-message"></div>
+            </div>
+
+            <div class="scores-section">
+                <div class="score-board">
+                    <div class="score-item">
+                        <span class="score-label">Your Score</span>
+                        <span id="user-score" class="score-value">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">Computer Score</span>
+                        <span id="computer-score" class="score-value">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">Ties</span>
+                        <span id="tie-score" class="score-value">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="reset-btn" class="reset-btn">Reset Game</button>
+                <button id="auto-play" class="auto-play-btn">Auto Play</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
